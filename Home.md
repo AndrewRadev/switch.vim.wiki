@@ -3,3 +3,5 @@ Welcome to the switch.vim wiki!
 This is a place to add potentially useful switches that haven't made it into the default switch definitions. If you've created one and would like to share it with the world, create a new page and add it to the list here:
 
 - [Erlang strings](Erlang-Strings)
+
+Wondering how to make your own? Take a look at [the relevant documentation](https://github.com/AndrewRadev/switch.vim#customization), or `:help switch-customization`.
