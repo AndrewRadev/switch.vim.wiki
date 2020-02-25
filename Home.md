@@ -5,5 +5,6 @@ This is a place to add potentially useful switches that haven't made it into the
 - [Erlang strings](Erlang-Strings)
 - [TeX/LaTeX strings](LaTeX-Strings)
 - [Git rebase strings](Git-interactive-rebase-Strings)
+- [React props](React-props)
 
 Wondering how to make your own? Take a look at [the relevant documentation](https://github.com/AndrewRadev/switch.vim#customization), or `:help switch-customization`.
