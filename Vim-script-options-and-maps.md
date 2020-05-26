@@ -1,8 +1,9 @@
-Three sets of definitions:
+Four sets of definitions:
 
 1. `map`↔`noremap`/`imap`↔`inoremap` etc.
 2. Switching between all options that can take a `no`, e.g. `set expandtab`↔`set noexpandtab`
-3.  Switching between the three possible options for `inccommand` (`""`, `"split"`, `"nosplit"`)
+3. Switching between the three possible options for `inccommand` (`""`, `"split"`, `"nosplit"`)
+4. `\|`↔`<Bar>`
 
 ```vim
 let b:switch_custom_definitions = [
@@ -16,5 +17,8 @@ let b:switch_custom_definitions = [
       \ { '\<\(set\s\+\(inccommand\|icm\)\s*=\s*\)$': '\1split' },
       \ { '\<\(set\s\+\(inccommand\|icm\)\s*=\s*\)split\>': '\1nosplit' },
       \ { '\<\(set\s\+\(inccommand\|icm\)\s*=\s*\)nosplit\>': '\1' },
+      \ " <Bar> <--> \|
+      \ { '\c<Bar>': '\\|' },
+      \ { '\\|': '<Bar>' }
       \]
 ```
