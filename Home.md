@@ -13,4 +13,4 @@ Wondering how to make your own? Take a look at [the relevant documentation](http
 
 There's also some ways to use the switch interface to change the behaviour of the plugin a bit:
 
-- [Switch a boolean on the line and return](Switch-boolean-on-line-and-return)
+- [Switch a boolean on line and return](Switch-boolean-on-line-and-return)
